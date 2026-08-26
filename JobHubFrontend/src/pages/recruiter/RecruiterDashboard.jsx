@@ -2,6 +2,7 @@ import { useState } from 'react';
 import { createJob } from '../../services/jobService';
 import { useToast } from '../../hooks/useToast';
 import { PlusCircle, Briefcase } from 'lucide-react';
+import { Link } from 'react-router-dom';
 
 export default function RecruiterDashboard() {
   const [showForm, setShowForm] = useState(false);
@@ -179,9 +180,8 @@ export default function RecruiterDashboard() {
           <Briefcase className="text-blue-600 mb-4" size={32} />
           <h3 className="text-lg font-semibold mb-2">Quick Stats</h3>
           <p className="text-gray-600">Manage your job postings and review applicants from the My Jobs section.</p>
-          <button onClick={() => window.location.href = '/recruiter/jobs'} className="mt-4 text-blue-600 hover:underline">
-            View My Jobs →
-          </button>
+          <Link to="/recruiter/jobs" className="mt-4 text-blue-600 hover:underline">View My Jobs →</Link>
+
         </div>
       </div>
     </div>
