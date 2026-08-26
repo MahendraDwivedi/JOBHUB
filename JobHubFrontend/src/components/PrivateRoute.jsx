@@ -36,4 +36,4 @@ export default function PrivateRoute({ allowedRoles }) {
 
   // All checks passed, render the child routes
   return <Outlet />;
-}
+} 
